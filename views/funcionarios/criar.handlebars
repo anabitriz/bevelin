@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Funcionário</title>
+</head>
+
+<body>
+
+    <h1>Cadastrar Funcionário</h1>
+
+    <form action="/funcionarios/criar" method="post">
+
+        <label>Nome:</label><br>
+        <input type="text" name="nome" required><br><br>
+
+        <label>Cargo:</label><br>
+        <input type="text" name="cargo" required><br><br>
+
+        <label>Telefone:</label><br>
+        <input type="text" name="telefone" required><br><br>
+
+        <button type="submit">Salvar</button>
+
+    </form>
+
+    <br>
+    <a href="/funcionarios">⬅ Voltar</a>
+
+</body>
+</html>

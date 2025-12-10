@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Funcionários</title>
+</head>
+
+<body>
+
+    <h1>Lista de Funcionários</h1>
+
+    <a href="/funcionarios/criar">➕ Cadastrar Funcionário</a>
+
+    <br><br>
+
+    {{#if funcionarios.length}}
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Cargo</th>
+                <th>Telefone</th>
+                <th>Ações</th>
+            </tr>
+
+            {{#each funcionarios}}
+            <tr>
+                <td>{{this.id}}</td>
+                <td>{{this.nome}}</td>
+                <td>{{this.cargo}}</td>
+                <td>{{this.telefone}}</td>
+                <td>
+                    <a href="/funcionarios/{{this.id}}">👁 Detalhar</a> |
+                    <a href="/funcionarios/editar/{{this.id}}">✏ Editar</a> |
+                    <a href="/funcionarios/deletar/{{this.id}}" onclick="return confirm('Excluir?')">🗑 Remover</a>
+                </td>
+            </tr>
+            {{/each}}
+        </table>
+    {{else}}
+        <p>Nenhum funcionário cadastrado.</p>
+    {{/if}}
+
+</body>
+</html>
